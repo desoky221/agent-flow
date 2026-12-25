@@ -1,4 +1,4 @@
-# Wajdan CRM (Agent Flow)
+# Agent Flow: Real-Estate CRM
 
 A real-estate CRM. Sales reps work their leads, talk to customers on WhatsApp and close deals in one place. Managers get dashboards and lead distribution. The pictures show the new design with demo data and invented people.
 
