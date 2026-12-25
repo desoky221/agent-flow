@@ -1,12 +1,19 @@
 # Wajdan CRM (Agent Flow)
 
-A real-estate CRM. Sales reps work their leads, talk to customers on WhatsApp and close deals in one place. Managers get dashboards and lead distribution. The pictures show a demo company.
+A real-estate CRM. Sales reps work their leads, talk to customers on WhatsApp and close deals in one place. Managers get dashboards and lead distribution. The pictures show the new design with demo data and invented people.
 
-![Admin dashboard](images/screenshot-1.png)
+![Dashboard in the new design](images/dashboard.png)
 
-![Leads list with demo names and hidden phone numbers](images/screenshot-2.png)
+<p>
+  <img src="images/leads.png" width="49%" alt="Leads list">
+  <img src="images/reports.png" width="49%" alt="Reports">
+</p>
 
-![Property inventory](images/inventory-top.png)
+<p align="center">
+  <img src="images/phone-today.png" width="30%" alt="Phone app: today">
+  <img src="images/phone-team.png" width="30%" alt="Phone app: team">
+  <img src="images/phone-properties.png" width="30%" alt="Phone app: properties">
+</p>
 
 ## Features
 
