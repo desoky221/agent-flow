@@ -1,30 +1,37 @@
-# Wajdan CRM AI (Agent Flow)
+# Wajdan CRM (Agent Flow)
 
-A real-estate CRM where sales reps work their leads, talk to customers on WhatsApp and close deals in one place. Admins and managers get dashboards, lead distribution and live monitoring.
+A real-estate CRM. Sales reps work their leads, talk to customers on WhatsApp and close deals in one place. Managers get dashboards and lead distribution. The pictures show a demo company.
 
 ![Admin dashboard](images/screenshot-1.png)
 
-<p>
-  <img src="images/screenshot-2.png" width="49%" alt="Leads management">
-  <img src="images/screenshot-3.png" width="49%" alt="Property inventory">
-</p>
+![Leads list with demo names and hidden phone numbers](images/screenshot-2.png)
+
+![Property inventory](images/inventory-top.png)
 
 ## Features
-- **Leads:** routing queues, assignment, duplicate detection, follow-ups, AI lead scoring
-- **AI buyer agent:** answers and qualifies customers on the company WhatsApp number (Claude API)
-- **Portal integration (Aqarmap):** leads arrive automatically, ads are posted and boosted, daily hot listings
-- **Property inventory:** projects, units, photos and sell-through stats
-- **Real-time:** live updates over WebSockets; mobile app with over-the-air updates
-- **Multi-company:** one platform, many real-estate companies
-- Campaigns, ad wallet, calendar, Excel/CSV import and export, MCP server for AI tools
 
-## My role: security & backend
-- **Security hardening:** blocked SSRF / DNS rebinding on image fetches, hardened sessions and Socket.IO headers, re-checked session users against the database, ran security scans and fixed what they found, and kept dependencies patched
-- Built the **Aqarmap integration:** lead-email forwarding settings, listings service, daily hot listings with a dry run and kill switch, and email alerts when the integration breaks
-- Made the AI buyer agent faster and cheaper (fewer tokens per reply)
-- Built **fast deploys** (upload only changed files) and mobile **OTA updates**, and got CI passing
+- **Leads:** distribution, duplicate detection, follow-ups, scoring from the reps' comments
+- **Property portal connection:** leads arrive by themselves, ads are posted from the CRM
+- **WhatsApp assistant** that collects what a buyer is looking for and hands over to a person
+- **AI assistant and analysis** for managers
+- Many companies on one system, a mobile app, a report dashboard with Excel and PDF, Arabic and English
+
+## My role: security and backend
+I work on it in a team of four. The new design and most of the new AI agents are my teammates' work.
+
+- **Security fixes:** requests to private addresses (SSRF and DNS rebinding), formulas in CSV exports, a password-reset page that revealed which emails exist, a stricter content security policy, safer sessions
+- **Property portal connection:** I wrote most of it: lead intake, ad posting, daily featured ads with an off switch, and alerts when it stops working
+- **WhatsApp assistant:** part of the first version, including tests from real conversations and shorter prompts
+- **Operations:** live releases that go to a test server first, faster deploys, app updates without a new install
+
+**December 2026** (69 of the team's 177 merged pull requests):
+
+- The report dashboard, with Excel, PDF and scheduled emails
+- The operators' console: safer sessions, separate accounts for each operator, current versions of its packages
+- Database backups every four hours, and a written guide to restore on a new server
+- Follow-up reminders at the right time, task buttons that really save, and many pages fully in Arabic
 
 ## Tech stack
-Node.js · Express · MySQL / PostgreSQL · Drizzle ORM · Socket.IO · Claude API · MCP · AWS (S3, SSM) · Expo · Docker · PM2 · Jest
+Node.js · Express · PostgreSQL · Drizzle ORM · Socket.IO · Claude API · Expo (React Native) · Next.js · AWS · Jest
 
-> **Source code is private** (client/team project). This page shows what was built and the result. Happy to walk through the code and architecture in an interview.
+> **The source code is private** (client or team project). This page shows what was built and my part in it. I am happy to walk through the design and the decisions in an interview.
